@@ -2,11 +2,11 @@
   "source": {
     "repository": "https://github.com/ghostty-org/ghostty.git",
     "ref": "main",
-    "commit": "e1fc390c192ca2ebba6b61403bb335f0d03b4d2b",
-    "short_commit": "e1fc390c192c"
+    "commit": "82796d8c6056bde6fd4e9b95101488a13378caa6",
+    "short_commit": "82796d8c6056"
   },
   "generator": {
-    "zig_version": "0.16.0",
-    "generated_at": "2026-08-06T03:40:41Z"
+    "zig_version": "0.17.0",
+    "generated_at": "2026-12-20T16:17:09Z"
   }
 }
